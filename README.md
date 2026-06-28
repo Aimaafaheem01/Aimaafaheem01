@@ -55,6 +55,11 @@ A full-stack productivity app with task management, habit tracking with a contri
 
 **[Movie Recommendation System](https://github.com/Aimaafaheem01/Movie-Recommendation-System)**
 A content-based movie recommendation engine using cosine similarity, built with Python and Streamlit on the TMDB 5000 dataset.
+🔗 [Live Demo](https://movie-recommendation-system-wjbryolfvcavm4nqsqwbmv.streamlit.app/)
+
+**[Rewrite vs Refactor Decision Calculator](https://refactor-or-rewrite-calculator.vercel.app/)**
+A decision-support tool that helps engineering teams decide whether to rewrite or refactor a system, using a weighted scoring algorithm across cost, timeline, team size, and technical debt — with a visual risk score meter.
+🔗 [Live Demo](https://refactor-or-rewrite-calculator.vercel.app/)
 
 ---
 
